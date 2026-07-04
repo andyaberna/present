@@ -1,0 +1,328 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Satset Digital - Meta Ads & AI Automator</title>
+    <meta
+      name="description"
+      content="Satset Digital adalah platform AI dan automasi Meta Ads untuk riset kompetitor, produksi materi iklan, publish campaign, dan monetisasi kredit."
+    >
+    <meta property="og:title" content="Satset Digital - Meta Ads & AI Automator">
+    <meta
+      property="og:description"
+      content="Presentation dashboard untuk Satset Digital, platform all-in-one bagi advertiser, media buyer, dan pemilik bisnis."
+    >
+    <meta property="og:type" content="website">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@20..48,400,0,0"
+      rel="stylesheet"
+    >
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <div class="mobile-backdrop" data-close-sidebar></div>
+    <div class="app-shell">
+      <aside class="sidebar" aria-label="Navigasi presentasi">
+        <div class="brand-row">
+          <button class="icon-button sidebar-close" type="button" aria-label="Tutup menu" data-close-sidebar>
+            <span class="material-symbols-rounded" aria-hidden="true">menu_open</span>
+          </button>
+          <div class="brand-mark" aria-hidden="true">S</div>
+          <div>
+            <p class="brand-name">Satset Digital</p>
+            <p class="brand-role">presentation deck</p>
+          </div>
+        </div>
+
+        <div class="selector-box">
+          <label for="persona">Target Pengguna</label>
+          <select id="persona" aria-label="Target pengguna">
+            <option>Media Buyer</option>
+            <option>Advertiser</option>
+            <option>Pemilik Bisnis</option>
+          </select>
+          <div class="selector-actions">
+            <button class="mini-button" type="button">
+              <span class="material-symbols-rounded" aria-hidden="true">add</span>
+              Tambah persona
+            </button>
+            <button class="icon-button danger" type="button" aria-label="Hapus persona">
+              <span class="material-symbols-rounded" aria-hidden="true">delete</span>
+            </button>
+          </div>
+        </div>
+
+        <nav class="nav-menu">
+          <a class="nav-item active" href="#overview">
+            <span class="material-symbols-rounded" aria-hidden="true">dashboard</span>
+            Dashboard
+          </a>
+
+          <p class="nav-label">Produk</p>
+          <a class="nav-item" href="#intelligence">
+            <span class="material-symbols-rounded" aria-hidden="true">travel_explore</span>
+            Ad Intelligence
+          </a>
+          <a class="nav-item" href="#creative">
+            <span class="material-symbols-rounded" aria-hidden="true">auto_awesome</span>
+            AI Creative Lab
+          </a>
+          <a class="nav-item" href="#publishing">
+            <span class="material-symbols-rounded" aria-hidden="true">rocket_launch</span>
+            Meta Publishing
+          </a>
+
+          <p class="nav-label">Bisnis</p>
+          <a class="nav-item" href="#monetization">
+            <span class="material-symbols-rounded" aria-hidden="true">payments</span>
+            Monetisasi
+          </a>
+          <a class="nav-item" href="#pitch">
+            <span class="material-symbols-rounded" aria-hidden="true">record_voice_over</span>
+            Elevator Pitch
+          </a>
+        </nav>
+
+        <div class="sidebar-footer">
+          <a class="nav-item" href="satset_presentation.md">
+            <span class="material-symbols-rounded" aria-hidden="true">description</span>
+            File markdown
+          </a>
+          <button class="nav-item danger-text" type="button">
+            <span class="material-symbols-rounded" aria-hidden="true">logout</span>
+            Keluar demo
+          </button>
+        </div>
+      </aside>
+
+      <main class="main-content">
+        <header class="topbar">
+          <button class="icon-button mobile-menu" type="button" aria-label="Buka menu" data-open-sidebar>
+            <span class="material-symbols-rounded" aria-hidden="true">menu</span>
+          </button>
+          <div>
+            <h1>Dashboard <span>Satset Digital</span></h1>
+            <p>Meta Ads & AI Automator</p>
+          </div>
+          <a class="topbar-cta" href="#pitch">
+            <span class="material-symbols-rounded" aria-hidden="true">play_arrow</span>
+            Buka pitch
+          </a>
+        </header>
+
+        <section class="hero-grid section" id="overview" data-section>
+          <article class="hero-card">
+            <div class="chip-row" aria-label="Status platform">
+              <span class="chip success">AI aktif</span>
+              <span class="chip">Meta Ads API</span>
+              <span class="chip warning">credit ready</span>
+            </div>
+            <h2>Asisten media buyer yang riset, bikin materi, dan publish iklan dari satu tempat.</h2>
+            <p>
+              Platform all-in-one untuk advertiser, media buyer, dan pemilik bisnis yang ingin scale Meta Ads tanpa tenggelam di kerja teknis.
+            </p>
+            <div class="hero-actions">
+              <a class="primary-button" href="#intelligence">
+                <span class="material-symbols-rounded" aria-hidden="true">ads_click</span>
+                Lihat fitur
+              </a>
+              <a class="secondary-button" href="#monetization">
+                Model kredit
+              </a>
+            </div>
+          </article>
+
+          <article class="status-panel" aria-label="Ringkasan produk">
+            <div class="panel-head">
+              <div>
+                <p class="panel-title">Satset Control</p>
+                <p class="panel-subtitle">mode presentasi</p>
+              </div>
+              <span class="status-badge">active</span>
+            </div>
+            <div class="metric-grid">
+              <div class="metric-card">
+                <span class="material-symbols-rounded" aria-hidden="true">search_insights</span>
+                <strong>5x</strong>
+                <small>free trial search</small>
+              </div>
+              <div class="metric-card">
+                <span class="material-symbols-rounded" aria-hidden="true">speed</span>
+                <strong>3-5</strong>
+                <small>menit launch</small>
+              </div>
+              <div class="metric-card">
+                <span class="material-symbols-rounded" aria-hidden="true">hub</span>
+                <strong>4</strong>
+                <small>mesin utama</small>
+              </div>
+              <div class="metric-card">
+                <span class="material-symbols-rounded" aria-hidden="true">wallet</span>
+                <strong>2</strong>
+                <small>wallet kredit</small>
+              </div>
+            </div>
+            <div class="ai-switch-row">
+              <div>
+                <strong>Balasan AI dan automasi campaign siap demo</strong>
+                <span>Lengkapi persona, creative angle, dan budget sebelum publish.</span>
+              </div>
+              <button class="switch-button" type="button" aria-pressed="false" data-switch>
+                <span></span>
+              </button>
+            </div>
+          </article>
+        </section>
+
+        <section class="section feature-layout" id="intelligence" data-section>
+          <div class="section-heading">
+            <span class="section-kicker">Ad Intelligence</span>
+            <h2>Riset iklan kompetitor yang sedang winning tanpa manual scrolling.</h2>
+            <p>
+              Temukan angle, page, format kreatif, dan sinyal iklan yang bertahan lama dari satu dashboard pencarian.
+            </p>
+          </div>
+          <div class="content-grid">
+            <article class="feature-card tall">
+              <span class="card-icon material-symbols-rounded" aria-hidden="true">travel_explore</span>
+              <h3>Smart Search Engine</h3>
+              <p>Pencarian iklan lintas negara berdasarkan keyword, nama halaman, atau tipe media.</p>
+            </article>
+            <article class="feature-card">
+              <span class="card-icon material-symbols-rounded" aria-hidden="true">track_changes</span>
+              <h3>Competitor Tracking</h3>
+              <p>Filter status aktif dan nonaktif untuk membaca mana iklan yang terbukti profit.</p>
+            </article>
+            <article class="feature-card visual-card">
+              <img
+                src="https://picsum.photos/seed/satset-ad-research/720/540"
+                alt="Visual riset iklan digital"
+                width="720"
+                height="540"
+                loading="lazy"
+              >
+            </article>
+            <article class="feature-card">
+              <span class="card-icon material-symbols-rounded" aria-hidden="true">bookmarks</span>
+              <h3>Saved Ads & History</h3>
+              <p>Bookmark referensi sebagai swipe file untuk tim kreatif dan proses testing berikutnya.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="section split-section" id="creative" data-section>
+          <div class="media-card">
+            <img
+              src="https://picsum.photos/seed/satset-ai-creative-lab/900/700"
+              alt="Visual produksi kreatif iklan"
+              width="900"
+              height="700"
+              loading="lazy"
+            >
+          </div>
+          <div class="copy-stack">
+            <span class="section-kicker">AI Creative Lab</span>
+            <h2>Pabrik konten otomatis untuk copy, image, pairing, dan preview.</h2>
+            <p>
+              Tim bisa membuat primary text, headline, CTA, gambar iklan, dan kombinasi A/B test jauh lebih cepat.
+            </p>
+            <div class="check-list">
+              <p><span class="material-symbols-rounded" aria-hidden="true">edit_note</span>AI Copywriter untuk angle promosi.</p>
+              <p><span class="material-symbols-rounded" aria-hidden="true">image</span>Image generator untuk aset siap testing.</p>
+              <p><span class="material-symbols-rounded" aria-hidden="true">view_quilt</span>Preview canvas sebelum publish.</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="section publishing-panel" id="publishing" data-section>
+          <div class="section-heading narrow">
+            <span class="section-kicker">1-Click Meta Publishing</span>
+            <h2>Setup campaign dari objektif sampai Ad live tanpa buka Ads Manager.</h2>
+            <p>
+              Struktur Campaign, AdSet, dan Ad dikirim via API dengan parameter penting yang sudah diinjeksi otomatis.
+            </p>
+          </div>
+          <div class="timeline-grid">
+            <article>
+              <span class="material-symbols-rounded" aria-hidden="true">manage_accounts</span>
+              <h3>Multi-Account Manager</h3>
+              <p>Kelola Facebook Profile, Ad Account, dan Fanpage dari satu panel kerja.</p>
+            </article>
+            <article>
+              <span class="material-symbols-rounded" aria-hidden="true">draft</span>
+              <h3>Campaign Draft Builder</h3>
+              <p>Siapkan objektif, budget, audience, dan jadwal campaign dengan format rapi.</p>
+            </article>
+            <article>
+              <span class="material-symbols-rounded" aria-hidden="true">schema</span>
+              <h3>Auto-Pixel & Conversion</h3>
+              <p>Pixel ID, promoted object, dan custom event type masuk sesuai standar API Meta.</p>
+            </article>
+            <article>
+              <span class="material-symbols-rounded" aria-hidden="true">cloud_upload</span>
+              <h3>Direct Publish</h3>
+              <p>Aset diupload, struktur campaign dibuat, lalu iklan siap live dengan sekali klik.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="section monetization-grid" id="monetization" data-section>
+          <div class="wallet-card">
+            <span class="section-kicker">Freemium & Monetization</span>
+            <h2>Hook gratis di awal, revenue lewat kredit saat user mulai scale.</h2>
+            <p>
+              Sistem kredit memisahkan free credit dan paid credit supaya trial terasa ringan, tapi monetisasi tetap jelas.
+            </p>
+            <div class="wallet-row">
+              <div>
+                <strong>Free Credit</strong>
+                <span>Reset harian untuk aktivasi awal.</span>
+              </div>
+              <strong class="wallet-number">5</strong>
+            </div>
+            <div class="wallet-row">
+              <div>
+                <strong>Paid Credit</strong>
+                <span>Top up untuk search, generate, dan publish.</span>
+              </div>
+              <strong class="wallet-number">Top up</strong>
+            </div>
+          </div>
+          <div class="pricing-stack">
+            <article>
+              <span class="material-symbols-rounded" aria-hidden="true">receipt_long</span>
+              <h3>Micro-transaction Log</h3>
+              <p>Setiap action punya biaya kredit berbeda supaya usage mudah dilacak.</p>
+            </article>
+            <article>
+              <span class="material-symbols-rounded" aria-hidden="true">shopping_cart_checkout</span>
+              <h3>Frictionless Upsell</h3>
+              <p>Popup top up muncul saat kuota habis tanpa mengganggu flow kerja user.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="section pitch-card" id="pitch" data-section>
+          <span class="section-kicker">Elevator Pitch</span>
+          <blockquote>
+            Satset Digital bukan sekadar tool. Ini asisten media buyer super cerdas yang mampu melakukan riset kompetitor, menulis kalimat promosi, membuat desain iklan, dan menayangkannya ke Meta Ads dalam satu platform yang mudah digunakan.
+          </blockquote>
+          <div class="pitch-actions">
+            <a class="primary-button" href="#overview">
+              <span class="material-symbols-rounded" aria-hidden="true">arrow_upward</span>
+              Kembali ke dashboard
+            </a>
+            <a class="secondary-button" href="satset_presentation.md">
+              Buka sumber markdown
+            </a>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
