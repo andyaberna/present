@@ -23,7 +23,14 @@ navLinks.forEach((link) => {
 
 switchButton?.addEventListener("click", () => {
   const isOn = switchButton.classList.toggle("is-on");
+  const label = isOn ? "Matikan automasi AI" : "Aktifkan automasi AI";
+  const labelText = switchButton.querySelector("[data-switch-label]");
   switchButton.setAttribute("aria-pressed", String(isOn));
+  switchButton.setAttribute("aria-label", label);
+  switchButton.setAttribute("title", label);
+  if (labelText) {
+    labelText.textContent = label;
+  }
 });
 
 const observer = new IntersectionObserver(

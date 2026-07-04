@@ -56,6 +56,16 @@ select {
   vertical-align: middle;
 }
 
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
 .app-shell {
   display: flex;
   min-height: 100dvh;
@@ -515,7 +525,7 @@ select {
   padding: 3px;
 }
 
-.switch-button span {
+.switch-thumb {
   display: block;
   width: 22px;
   height: 22px;
@@ -529,7 +539,7 @@ select {
   background: var(--success);
 }
 
-.switch-button.is-on span {
+.switch-button.is-on .switch-thumb {
   transform: translateX(20px);
 }
 
